@@ -1,11 +1,13 @@
 import { useState } from 'react'
+import Header from './header'
 
 
 function App() {
   return (
     <>
-    <h1 className='text-amber-300'>helloo</h1>
-     </>
+    <Header/>
+    <h1 className='text-amber-300'>hello Jenish</h1>
+    </>
   )
 }
 
